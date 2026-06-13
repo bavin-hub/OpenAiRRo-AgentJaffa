@@ -1,7 +1,7 @@
 from ollama import chat
 
 response = chat(
-    model='llama3.2',
+    model='huihui_ai/gemma-4-abliterated:e4b',
     messages=[
         {
             'role': 'user',
