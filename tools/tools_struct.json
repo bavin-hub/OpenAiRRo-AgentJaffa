@@ -1,0 +1,209 @@
+{"all_tools": [
+
+{
+        "type": "function",
+        "function": {
+            "name": "get_weather",
+            "description": "Get weather for a city",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "location": {
+                        "type": "string",
+                        "description": "City name"
+                    }
+                },
+                "required": ["location"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "get_time",
+            "description": "Get time for a location",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "location": {
+                        "type": "string",
+                        "description": "location name"
+                    }
+                },
+                "required": ["location"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "get_current_location_info",
+            "description": "Gets current location info",
+            "parameters": {
+                "type": "object",
+                "properties": {},
+                "required": []
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "play_music",
+            "description": "Play music according to artist or movie name",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "artist_name": {
+                        "type": "string",
+                        "description": "the music artist name"
+                    },
+                    "movie_name": {
+                        "type": "string",
+                        "description": "the movie name"
+                    }
+                },
+                "required": []
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "web_browser",
+            "description": "searches web and gets results",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "search_query": {
+                        "type": "string",
+                        "description": "the music artist name"
+                    }
+                },
+                "required": ["search_query"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "control_drone",
+            "description": "control and command the drone",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "lat": {
+                        "type": "string",
+                        "description": "the latitude"
+                    },
+                    "long": {
+                        "type": "string",
+                        "description": "the longitude"
+                    }
+                },
+                "required": ["lat", "long"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "mail_access",
+            "description": "send mail",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "to": {
+                        "type": "string",
+                        "description": "mail of the to person"
+                    },
+                    "content": {
+                        "type": "string",
+                        "description": "the content to be sent"
+                    }
+                },
+                "required": ["to", "content"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "control_humanoid",
+            "description": "send high level control commands to the humanoid robots",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "description": "control query/command that the robot has to follow"
+                    }
+                },
+                "required": ["query"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "pc_control",
+            "description": "send high level commands to control the pc",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "pc_query": {
+                        "type": "string",
+                        "description": "control query/command that will be executed by the pc"
+                    }
+                },
+                "required": ["pc_query"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "home_control",
+            "description": "send high level command to control all the appliances in the home",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "command": {
+                        "type": "string",
+                        "description": "control query/command that will be used to control the house/home"
+                    }
+                },
+                "required": ["command"]
+            }
+        }
+    },
+
+    {
+        "type": "function",
+        "function": {
+            "name": "video_control",
+            "description": "send commands to control a video - play, delete, rewind, fast forward, pause",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "video_query": {
+                        "type": "string",
+                        "description": "control command that will be used to control the video"
+                    }
+                },
+                "required": ["video_query"]
+            }
+        }
+    }
+
+
+]}

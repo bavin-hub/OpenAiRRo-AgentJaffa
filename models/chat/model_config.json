@@ -1,0 +1,4 @@
+{"name":"huihui_ai/qwen3.5-abliterated:9b",
+ "system_bio_path":"/home/bavin/ws/OpenAiRRo-AgentJaffa/configs/system_bio.md",
+ "system_prompt_path":"/home/bavin/ws/OpenAiRRo-AgentJaffa/configs/system_prompt.md",
+ "available_tools":"/home/bavin/ws/OpenAiRRo-AgentJaffa/tools/tools_struct.json"}
